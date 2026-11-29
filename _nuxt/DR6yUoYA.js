@@ -1,0 +1,1 @@
+import{ao as n,o as a,a0 as s}from"./-xEnSpOH.js";function d(){const o=n("desktop-viewport",()=>window.matchMedia("(min-width: 1024px)").matches);return a(()=>{const e=window.matchMedia("(min-width: 1024px)"),t=()=>{o.value=e.matches};t(),e.addEventListener("change",t),s(()=>e.removeEventListener("change",t))}),o}export{d as u};

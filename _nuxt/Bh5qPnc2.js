@@ -1,0 +1,1 @@
+import{ah as n,ai as o,aj as r,ak as h,al as s}from"./-xEnSpOH.js";const l=n(async e=>{let t,a;const i=o(),{checkAuth:u}=r();if(!i.isAuthenticated||([t,a]=h(()=>u()),t=await t,a(),!t)){if(e.path!=="/login")return s("/login")}else if(e.path==="/login")return s("/")});export{l as default};
