@@ -1,0 +1,1 @@
+import{V as n,W as o,X as r,Y as c,Z as s}from"./BAKXs6Wo.js";const l=n(async e=>{let t,a;const u=o(),{checkAuth:i}=r();if(!u.isAuthenticated||([t,a]=c(()=>i()),t=await t,a(),!t)){if(e.path!=="/login")return s("/login")}else if(e.path==="/login")return s("/")});export{l as default};
