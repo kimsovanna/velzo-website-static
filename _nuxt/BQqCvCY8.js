@@ -1,0 +1,1 @@
+import{u as o}from"./DLZZOGhH.js";import{a as r,c as s,Q as n,u as c}from"./DEkX20_S.js";const p={__name:"SharedResponsiveView",props:{model:{type:Object,default:()=>({})},mobile:{type:[Object,Function],required:!0},desktop:{type:[Object,Function],required:!0}},setup(e){const t=o();return(u,a)=>(r(),s(n(c(t)?e.desktop:e.mobile),{model:e.model},null,8,["model"]))}};export{p as _};
