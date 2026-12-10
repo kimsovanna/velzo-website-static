@@ -1,0 +1,1 @@
+const i=[{label:"Eatery",icon:"Shop",to:"/eatery"},{label:"Near Me",icon:"Location",to:"/near-me"},{label:"Video",icon:"VideoPlay",to:"/video"},{label:"Promotion",icon:"TicketDiscount",to:"/promotion"}];function a(o,e){return o===e||o.startsWith(e+"/")||e==="/eatery"&&o==="/"||e==="/video"&&o==="/all-video"}export{a as i,i as m};

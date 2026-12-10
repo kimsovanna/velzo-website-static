@@ -1,0 +1,1 @@
+import{P as r}from"./w4oTOh3q.js";import{a as t,c as o}from"./qtLsWL7B.js";import"./T-av3RQv.js";import"./D_whdNd_.js";import"./BH-kkEQ8.js";import"./DlAUqK2U.js";import"./zAO2-QS3.js";import"./BdeTyg9O.js";import"./dl-ewwZ5.js";const h={__name:"sign-up",setup(p){return(e,m)=>(t(),o(r,{register:""}))}};export{h as default};

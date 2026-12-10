@@ -1,0 +1,1 @@
+import{ac as n,ad as o,ae as r,af as c,ag as s}from"./qtLsWL7B.js";const f=n(async t=>{let e,a;const u=o(),{checkAuth:i}=r();if(!u.isAuthenticated||([e,a]=c(()=>i()),e=await e,a(),!e)){if(t.path!=="/login")return s("/login")}else if(t.path==="/login")return s("/")});export{f as default};
