@@ -1,1 +1,0 @@
-import{P as r}from"./DFko1lPB.js";import{a as t,c as o}from"./D-VeJHqi.js";import"./BX3D2SYz.js";import"./JlHQxlIe.js";import"./Bp2t_5a4.js";import"./DlAUqK2U.js";import"./BcGXmDVg.js";import"./CXkB9Nyo.js";const g={__name:"register",setup(e){return(p,m)=>(t(),o(r,{register:""}))}};export{g as default};
