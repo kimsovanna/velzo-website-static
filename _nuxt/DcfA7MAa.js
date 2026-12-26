@@ -1,0 +1,1 @@
+import{ao as i,ag as n,ah as r,ap as h,a9 as s}from"./CQar6TOe.js";const l=i(async e=>{let t,a;const o=n(),{checkAuth:u}=r();if(!o.isAuthenticated||([t,a]=h(()=>u()),t=await t,a(),!t)){if(e.path!=="/login")return s("/login")}else if(e.path==="/login")return s("/")});export{l as default};
