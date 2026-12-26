@@ -1,0 +1,1 @@
+import{X as o,o as a,F as s}from"./CC-oXoZ4.js";function d(){const n=o("desktop-viewport",()=>window.matchMedia("(min-width: 1024px)").matches);return a(()=>{const e=window.matchMedia("(min-width: 1024px)"),t=()=>{n.value=e.matches};t(),e.addEventListener("change",t),s(()=>e.removeEventListener("change",t))}),n}export{d as u};
