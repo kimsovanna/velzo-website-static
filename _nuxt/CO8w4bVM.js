@@ -1,0 +1,1 @@
+import{an as u,af as i,ag as r,ao as c,a8 as s}from"./B0m93ELp.js";const f=u(async e=>{let t,a;const n=i(),{checkAuth:o}=r();if(!n.isAuthenticated||([t,a]=c(()=>o()),t=await t,a(),!t)){if(e.path!=="/login")return s("/login")}else if(e.path==="/login")return s("/")});export{f as default};

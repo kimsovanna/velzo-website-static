@@ -1,0 +1,6 @@
+# Velzo content may not be copied in bulk or used to train AI models.
+# Terms: https://velzo24.com/terms
+User-agent: *
+Allow: /
+
+Sitemap: https://velzo24.com/sitemap.xml
