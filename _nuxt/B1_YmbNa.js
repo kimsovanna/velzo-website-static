@@ -1,0 +1,1 @@
+import{ai as s}from"./D-VeJHqi.js";const e=()=>{const{t:n}=s();return{switchEnToKm:t=>t,translate:t=>n(t)}};export{e as u};
