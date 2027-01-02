@@ -1,0 +1,1 @@
+import{c0 as u,a0 as n,c1 as o,g as r,n as c,k as h}from"./C4mUp09b.js";const l=u(async a=>{let t,e;const s=n();if([t,e]=o(()=>r().checkAuth()),await t,e(),!s.isAuthenticated)return c(h("/login",a.fullPath))});export{l as default};

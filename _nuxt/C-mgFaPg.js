@@ -1,0 +1,1 @@
+import{a6 as t,al as e,ap as l,x as n}from"./C4mUp09b.js";const p=t({name:"QToolbarTitle",props:{shrink:Boolean},setup(o,{slots:s}){const a=n(()=>"q-toolbar__title ellipsis"+(o.shrink?" col-shrink":""));return()=>e("div",{class:a.value},l(s.default))}});export{p as _};

@@ -1,0 +1,1 @@
+import{bD as o}from"./C4mUp09b.js";function s(i){const t=e=>()=>i()?.[e];o({title:t("title"),description:t("description"),ogTitle:t("title"),ogDescription:t("description"),twitterTitle:t("title"),twitterDescription:t("description")})}export{s as u};

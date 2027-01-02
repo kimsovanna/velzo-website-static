@@ -1,0 +1,1 @@
+import{a6 as e,al as s,ap as n,x as r}from"./C4mUp09b.js";const p=e({name:"QToolbar",props:{inset:Boolean},setup(o,{slots:t}){const a=r(()=>"q-toolbar row no-wrap items-center"+(o.inset?" q-toolbar--inset":""));return()=>s("div",{class:a.value,role:"toolbar"},n(t.default))}});export{p as _};
